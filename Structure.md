@@ -8,8 +8,7 @@ A list of linked shares shall be included.
 ### Share Class DocType
 This doctype is a list of all the class of shares and a description of them.
 
-
-### Share DocType
+### Share DocType
 This registers the name of the shares, and share class, as well as which account will they be registered to by default.
 
 ### Share Issue
